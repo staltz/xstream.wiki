@@ -1,1 +1,1 @@
-![Cheatsheet](https://cloud.githubusercontent.com/assets/370488/17834610/34c15564-6706-11e6-9849-071d192f6c4d.png)
+[![Cheatsheet](https://cloud.githubusercontent.com/assets/370488/17834610/34c15564-6706-11e6-9849-071d192f6c4d.png)](https://cloud.githubusercontent.com/assets/370488/17834610/34c15564-6706-11e6-9849-071d192f6c4d.png)
